@@ -61,7 +61,22 @@ header ul a {
     margin-top: 15px;
     text-align: center;
 }
-header .cta-button {
+input {
+    width: 309px; height: 35px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 17px;
+    line-height: 36px;/*調整行高順變設定邊框高度*/
+    border: none;/*設定邊框*/
+    border-radius: 10px;/*設定邊框圓角*/
+    padding-left: 32px;/*把輸入框中文字內縮，預留圖片的空間*/
+    background-color: #434343;
+    background-image: url(image/search.svg);
+    background-repeat: no-repeat;/*讓背景圖不要重複(因為預設會重複)*/
+    background-position: 8px center;/*設定背景圖片靠左 6px，上下居中*/
+    margin-top: 10px; 
+}
+
+/*header .cta-button {
     width: 309px; height: 30px;
     border: 0;
     color: #bdbdbd;
@@ -86,7 +101,7 @@ header .cta-button:hover {
     margin-top: 15px;
     border-radius: 5px;
     cursor: pointer;
-}
+}*/
 
 /*main設定*/
 main {
