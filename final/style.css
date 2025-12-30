@@ -61,7 +61,15 @@ header ul a {
     margin-top: 15px;
     text-align: center;
 }
-input {
+header ul a:hover {
+    display: block;
+    color: #7b7b7b;
+    font-size: 17px;
+    padding: 7px 7px;
+    margin-top: 15px;
+    text-align: center;
+}
+header input {
     width: 309px; height: 35px;
     font-family: 'Times New Roman', Times, serif;
     font-size: 17px;
